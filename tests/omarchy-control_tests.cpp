@@ -3895,8 +3895,8 @@ esac)SH");
             else
                 expected << entry->id;
         }
-        QCOMPARE(expected.size() + natives.size(), 72);
-        QCOMPARE(expected.size(), 69);
+        QCOMPARE(expected.size() + natives.size(), 71);
+        QCOMPARE(expected.size(), 68);
         QCOMPARE(placed.size(), QSet<QString>(placed.begin(), placed.end()).size());
         placed.sort();
         expected.sort();

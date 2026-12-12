@@ -10272,6 +10272,9 @@
   "page": "system",
   "section": "Region",
   "label": "Region edition",
+  "type": "action",
+  "domain": "C01",
+  "integration": "external-helper",
   "description": "Set this machine's edition: China or global. Needs sudo and hands off to an update.",
   "keywords": [
    "region",
