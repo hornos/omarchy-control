@@ -12275,7 +12275,7 @@ esac)SH");
             for (const QString &key : traits.activation)
                 QVERIFY2(ProfileTraits::describeActivation(key) != key, qPrintable(entry.id + ": " + key));
         }
-        QCOMPARE(portable, 41);
+        QCOMPARE(portable, 43);
     }
     void profileRoundTripsBetweenMachines() {
         QTemporaryDir store;
